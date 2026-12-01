@@ -3,7 +3,7 @@ on: workflow_dispatch
 jobs:
   literal: 
     runs-on: ubunti-latest
-    steps:
+    steps: 
       - name: Literal Test
       run: |
         echo "Boolean: ${{ true }}"
