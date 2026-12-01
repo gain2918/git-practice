@@ -2,10 +2,10 @@ name: Literal Example
 on: workflow_dispatch
 jobs:
   literal: 
-    runs-on: ubunti-latest
+    runs-on: ubuntu-latest
     steps: 
       - name: Literal Test
-      run: |
+        run: |
         echo "Boolean: ${{ true }}"
         echo "Integer: ${{ 100 }}"
         echo "Float: ${{3.14}}"
