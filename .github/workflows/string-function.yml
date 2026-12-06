@@ -15,4 +15,3 @@ jobs:
           TEST_CASE: ${{ contains('Hello GitHub', 'github') }}
 
         run: printenv | grep '^TEST_' | sort
-string-function.yam
