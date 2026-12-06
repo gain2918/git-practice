@@ -8,7 +8,7 @@ jobs:
         run: |
           echo "Boolean: ${{ true }}"
           echo "Integer: ${{ 100 }}"
-          echo "Float: ${{3.14}}"
-          echo "String: ${{Hello GitHub}}"
-          echo "String: ${{String can also be written i nthis form}}"
-          echo "Null: ${{Null}}"
+          echo "Float: ${{ 3.14 }}"
+          echo "String: ${{ 'Hello GitHub' }}"
+          echo "String: ${{ 'String can also be written in this form' }}"
+          echo "Null: ${{ null }}"
