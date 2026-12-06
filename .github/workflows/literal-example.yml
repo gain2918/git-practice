@@ -11,4 +11,4 @@ jobs:
         echo "Float: ${{3.14}}"
         echo "String: ${{Hello GitHub}}"
         echo "String: ${{String can also be written i nthis form}}"
-        echo "${{Null}}"
+        echo "Null": ${{Null}}"
