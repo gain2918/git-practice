@@ -1,5 +1,5 @@
 name: Hello    # 워크플로우명
-on: push       # 이벤트
+on: workflow_dispatch       # 이벤트
 jobs:          # 잡 정의
   hello:
     runs-on: ubuntu-latest
