@@ -1,4 +1,3 @@
-
 def final_total(price, qty, discount):
     if discount < 0 or discount > 100:
         raise ValueError("invalid discount")
