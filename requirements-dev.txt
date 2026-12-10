@@ -1,0 +1,6 @@
+
+pytest
+ruff
+pytest-cov
+fastapi
+httpx

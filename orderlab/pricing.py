@@ -11,3 +11,7 @@ def final_total(price, qty, discount):
         shipping_fee = 0
 
     return discounted_price + shipping_fee
+
+
+def subtotal(price, quantity):
+    return price * quantity
