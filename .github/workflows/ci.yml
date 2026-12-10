@@ -25,4 +25,4 @@ jobs:
         run: ruff format --check .
 
       - name: Run Pytest
-        run: pytests
+        run: pytest
