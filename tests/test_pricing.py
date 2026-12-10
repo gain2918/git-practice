@@ -19,6 +19,7 @@ def test_final_total(price, qty, discount, expected):
 
 
 # 예외 테스트
+# @pytest.mark.parametrize로 여러 입력값을 하나의 테스트 함수로 검사
 @pytest.mark.parametrize("discount", [-1, 101])
 def test_invalid_discount(discount):
     with pytest.raises(ValueError, match="invalid discount"):
