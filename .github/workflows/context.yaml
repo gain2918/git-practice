@@ -1,5 +1,5 @@
 name: Contexts  #workflow ID
-on: push # event trigger
+on: workflow_dispatch # event trigger
 jobs: # job
   print: # job id, runner id name, 사용자 임의 정의 가능
     runs-on: ubuntu-latest # runner 실행 환경 설정
